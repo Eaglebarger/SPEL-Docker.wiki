@@ -1,4 +1,4 @@
-A) How to create a standard docker image
+A) How to create a standard docker image?
 
 There are multiple ways to get a preexisting docker image. The first is directly through docker desktop where there is a search bar directly linked to docker hub (a database of docker images) that allows for images to be downloaded directly. 
 
@@ -8,7 +8,7 @@ The Second option is to find them from Docker Hub and use the command to pull th
 
 ![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/d25f70b3-3764-4968-8dec-7a3953851316)
 
-B) How to create a docker image with a customized software environment (ELM/Compilers) on desktops? 
+B) How to create a docker image with a customized software environment? 
 
 The actual docker image starts with a Directory for the docker and a Dockerfile (with that exact name and no file extension) inside of that directory. The dockerfile is then built in the following format:
 
