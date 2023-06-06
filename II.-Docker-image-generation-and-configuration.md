@@ -16,4 +16,5 @@ The actual docker image starts with a Directory for the docker and a Dockerfile 
 
 The last step is to build and run with the corresponding docker commands in the host terminal.  
 e.g. "docker buildx create --name multibuilder --use"
+
 then "docker run -t -i --hostname=docker --user=modeluser -v VolELM_inputs:/inputdata/ -v VolELM_runs:/output/ yuanfornl/elm_docker2022:latest"
