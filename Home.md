@@ -1,4 +1,8 @@
 Welcome to the ELM-Docker wiki!
+
+Docker Description and Incorporation with Project Needs
+
+
 This basic summary aims to describe how we will utilize docker containers to: customize software and customize base images that will allow for SPEL and ELM input languages/code, incorporate NVHPC and GPU utilization, and lastly, provide the ability to deploy the custom docker in a cloud environment.
 
 Docker Images & Customization Preliminary Summary Report: Docker has revolutionized the way software is deployed and managed by introducing containerization technology. It allows developers to package applications and their dependencies into containers, ensuring consistent environments across different computing environments. These containers are portable, isolated, and lightweight, providing an ideal solution for software deployment and scalability.
