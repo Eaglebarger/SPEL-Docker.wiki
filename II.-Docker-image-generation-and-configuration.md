@@ -12,7 +12,8 @@ B) How to create a docker image with a customized software environment (ELM/Comp
 
 The actual docker image starts with a Directory for the docker and a Dockerfile (with that exact name and no file extension) inside of that directory. The dockerfile is then built in the following format:
 
-![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/6b1270b0-1352-4e6d-b59d-e21225295d57)
+![Screenshot 2023-06-06 at 13 44 34](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/2a1d6bf6-7b14-49d1-8692-48409c64b553)
+
 
 The last step is to build and run with the corresponding docker commands in the host terminal.  
 e.g. "docker buildx create --name multibuilder --use"
