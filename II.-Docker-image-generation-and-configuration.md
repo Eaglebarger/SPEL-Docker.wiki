@@ -1,5 +1,6 @@
 A) How to create a standard docker image
-There are multiple ways to get a preexisting docker image. The first is directly through docker desktop where there is a search bar directly linked to docker hub (a database of docker images) that allows for images to be downloaded directly. 
+
+!There are multiple ways to get a preexisting docker image. The first is directly through docker desktop where there is a search bar directly linked to docker hub (a database of docker images) that allows for images to be downloaded directly. 
 
 ![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/14e3127e-7544-450b-abfb-aca1bd5eef47)
 
