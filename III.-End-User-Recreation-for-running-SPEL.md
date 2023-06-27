@@ -1,18 +1,23 @@
 # 1- Pull image to local machine 
-	## a. docker desktop: under images, search _fje1223/spel_docker_nvhpc:latest_ and pull
+	## a. docker desktop: 
+under images, search _fje1223/spel_docker_nvhpc:latest_ and pull
  
 ![Picture-1](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/301ac315-f0dd-429a-aa0a-f61e7d7c8ba5)
 
 	## b. terminal: 
+
 `docker pull fje1223/spel_docker_nvhpc:latest`
 
 # 2- Run image: 
-	## a. docker desktop: in images tab, play the image and give it your own name, which will then show up in the containers as running the application. 
+	## a. docker desktop: 
+in images tab, play the image and give it your own name, which will then show up in the containers as running the application.
+ 
 ![Picture0](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/2a54c8eb-e89a-474a-aca3-35a3abc9f9f0)
 
  
 
-	## b. terminal: command= 
+	## b. terminal: 
+
 ### i)`docker images` (Shows that you’ve successfully pulled the image too)
 ### ii) If on the DGX Machine with GPU utilization:
  `nvidia-docker run –gpus 0 -t -i fje1223/spel_docker_nvhpc:latest`
