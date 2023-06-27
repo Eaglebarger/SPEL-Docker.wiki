@@ -1,3 +1,7 @@
+2 Options:
+   A) Pull/Create Standard or Existing Image
+   B) Build/Create Custom Docker Image
+
 A) How to create a standard docker image?
 
 There are multiple ways to get a preexisting docker image. The first is directly through docker desktop where there is a search bar directly linked to docker hub (a database of docker images) that allows for images to be downloaded directly. 
