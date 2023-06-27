@@ -1,3 +1,5 @@
+The Corresponding how to gives two options, running from Docker Desktop GUI (a) or from command terminal (b)
+
 # 1- Pull image to local machine 
 	## a. docker desktop: 
 under images, search _fje1223/spel_docker_nvhpc:latest_ and pull
