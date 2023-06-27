@@ -1,25 +1,44 @@
-2 Options:
-   A) Pull/Create Standard or Existing Image
-   B) Build/Create Custom Docker Image
+## Docker Image Creation Options
 
-A) How to create a standard docker image?
+There are two options for creating a Docker image:
 
-There are multiple ways to get a preexisting docker image. The first is directly through docker desktop where there is a search bar directly linked to docker hub (a database of docker images) that allows for images to be downloaded directly. 
+### Option A: Pull/Create Standard or Existing Image
 
-![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/14e3127e-7544-450b-abfb-aca1bd5eef47)
+1. Pull a preexisting Docker image directly from Docker Desktop:
+   - Docker Desktop provides a search bar linked to Docker Hub, a database of Docker images.
+   - Use the search bar to find the desired image and download it.
 
-The Second option is to find them from Docker Hub and use the command to pull that image down with any optional tags that may or may not be needed. 
+   ![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/14e3127e-7544-450b-abfb-aca1bd5eef47)
 
-![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/d25f70b3-3764-4968-8dec-7a3953851316)
+2. Alternatively, find the image on Docker Hub and use the following command to pull it with optional tags:
+   ```
+   docker pull <image-name>:<tag>
+   ```
 
-B) How to create a docker image with a customized software environment? 
+   ![image](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/d25f70b3-3764-4968-8dec-7a3953851316)
 
-The actual docker image starts with a Directory for the docker and a Dockerfile (with that exact name and no file extension) inside of that directory. The dockerfile is then built in the following format:
+### Option B: Build/Create Custom Docker Image
 
-![Screenshot 2023-06-06 at 13 44 34](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/2a1d6bf6-7b14-49d1-8692-48409c64b553)
+To create a Docker image with a customized software environment, follow these steps:
 
+1. Start with a directory for the Docker image creation.
+2. Inside that directory, create a file named `Dockerfile` (without any file extension).
+3. Build the Dockerfile using the following format:
 
-The last step is to build and run with the corresponding docker commands in the host terminal.  
-e.g. "docker buildx create --name multibuilder --use"
+   ![Screenshot 2023-06-06 at 13 44 34](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/2a1d6bf6-7b14-49d1-8692-48409c64b553)
 
-then "docker run -t -i --hostname=docker --user=modeluser -v VolELM_inputs:/inputdata/ -v VolELM_runs:/output/ yuanfornl/elm_docker2022:latest"
+4. Finally, build and run the Docker image using the corresponding Docker commands in the host terminal.
+   For example:
+   - Create a build instance:
+     ```
+     docker buildx create --name multibuilder --use
+     ```
+
+   - Run the Docker image:
+     ```
+     docker run -t -i --hostname=docker --user=modeluser -v VolELM_inputs:/inputdata/ -v VolELM_runs:/output/ yuanfornl/elm_docker2022:latest
+     ```
+
+Please ensure that you have the necessary dependencies and configurations in place before building and running the Docker image.
+
+Feel free to replace `<image-name>` with the actual name of the image you want to pull, and `<tag>` with the desired tag, if applicable.
