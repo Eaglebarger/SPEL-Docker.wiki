@@ -7,7 +7,7 @@ under images, search _fje1223/spel_docker_nvhpc:latest_ and pull
 ![Picture-1](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/301ac315-f0dd-429a-aa0a-f61e7d7c8ba5)
 
 ## 	b. terminal: 
-docker pull fje1223/spel_docker_nvhpc:latest
+`### docker pull fje1223/spel_docker_nvhpc:latest`
 
 # 2- Run image: 
 	a. docker desktop: 
