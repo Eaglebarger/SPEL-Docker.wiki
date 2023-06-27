@@ -29,5 +29,5 @@ in images tab, play the image and give it your own name, which will then show up
   
 <img width="447" alt="Picture1" src="https://github.com/Eaglebarger/ELM-Docker/assets/116767891/cad8d8cf-99f7-45e2-ba79-04df8e26240e">
 
-# note that the screenshots are just for command/window reference and are not exact to image/program
+*note that the screenshots are just for command/window reference and are not exact to image/program
  
