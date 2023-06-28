@@ -6,14 +6,14 @@
    - Open Docker Desktop and go to the Images section.
    - Search for "_fje1223/spel_docker_nvhpc:latest_" and pull the image.
 
-   ![Picture-1](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/301ac315-f0dd-429a-aa0a-f61e7d7c8ba5)
+![Screenshot 2023-06-28 at 12 20 56](https://github.com/Eaglebarger/SPEL-Docker/assets/116767891/7ee59c8d-795a-45a1-b460-176beb8717b2)
 
 2. Run the Docker image:
    - Go to the Images tab in Docker Desktop.
    - Launch the image and provide a custom name for it.
    - The container with the running application will appear in the Containers section.
 
-   ![Picture0](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/2a54c8eb-e89a-474a-aca3-35a3abc9f9f0)
+![Screenshot 2023-06-28 at 12 22 32](https://github.com/Eaglebarger/SPEL-Docker/assets/116767891/eac66c63-37af-4481-856c-5c0525b7dcbe)
 
 ### Option 2: Command Terminal
 
@@ -33,7 +33,8 @@
      docker run -t -i fje1223/spel_docker_nvhpc:latest
      ```
 
-   ![Picture1](https://github.com/Eaglebarger/ELM-Docker/assets/116767891/cad8d8cf-99f7-45e2-ba79-04df8e26240e)
+![Screenshot 2023-06-28 at 12 23 43](https://github.com/Eaglebarger/SPEL-Docker/assets/116767891/7af1299d-7ec5-43b2-af54-69e455de3d84)
+
    (Note: The screenshots are for reference only and may not exactly match your setup.)
 
 ## Executing SPEL
