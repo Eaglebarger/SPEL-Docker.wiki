@@ -40,9 +40,9 @@
 
 SPEL Origination/Documentation: [SPEL GitHub Repository](https://github.com/peterdschwartz/SPEL_OpenACC)
 
-Follow the steps below to execute SPEL:
+Follow the steps below to execute SPEL with GPU utilization from within the running container (-i flag after running):
 
-1. Create the module test:
+1. Create the module test from the app/SPEL_OpenACC/scripts Directory:
    ```
    python3 UnitTestforELM.py
    ```
